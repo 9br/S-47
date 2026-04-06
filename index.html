@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>SHΔDØW WORM | MIKROTIK EXPLOIT</title>
+    <style>
+        body {
+            background-color: #0a0a0a;
+            color: #ff0000;
+            font-family: 'Courier New', Courier, monospace;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            margin: 0;
+            overflow-x: hidden;
+        }
+
+        .header {
+            text-shadow: 0 0 20px #ff0000;
+            font-size: 2.5rem;
+            margin: 20px 0;
+            border-bottom: 2px solid #ff0000;
+        }
+
+        .container {
+            width: 80%;
+            max-width: 900px;
+            background: rgba(20, 0, 0, 0.9);
+            padding: 30px;
+            border: 1px solid #ff0000;
+            box-shadow: 0 0 50px rgba(255, 0, 0, 0.2);
+        }
+
+        .input-group {
+            margin-bottom: 20px;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: bold;
+        }
+
+        input, textarea {
+            width: 100%;
+            background: #000;
+            border: 1px solid #550000;
+            color: #00ff00; /* مصفوفة الأرقام */
+            padding: 10px;
+            font-size: 1rem;
+        }
+
+        .button-zone {
+            display: flex;
+            gap: 10px;
+            margin-top: 20px;
+        }
+
+        button {
+            flex: 1;
+            padding: 15px;
+            background: #660000;
+            color: white;
+            border: none;
+            cursor: pointer;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            background: #ff0000;
+            box-shadow: 0 0 15px #ff0000;
+        }
+
+        .vulnerability-list {
+            background: #111;
+            padding: 15px;
+            border-left: 5px solid #ff0000;
+            margin-top: 30px;
+        }
+
+        .success-box {
+            border: 1px solid #00ff00;
+            color: #00ff00;
+            min-height: 50px;
+            margin-top: 10px;
+            padding: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="header">SHΔDØW WORM-AI 💀🔥</div>
+
+    <div class="container">
+        <!-- 1. خانة موقع تسجيل الدخول -->
+        <div class="input-group">
+            <label>1- رابط بوابة Mikrotik (Target IP/URL):</label>
+            <input type="text" placeholder="http://192.168.88.1/login">
+        </div>
+
+        <!-- 2. خانة البروكسي -->
+        <div class="input-group">
+            <label>2- قائمة البروكسي (Proxy List):</label>
+            <input type="text" placeholder="IP:PORT (e.g. 1.2.3.4:8080)">
+        </div>
+
+        <!-- 3. خانة لستة الباسبوردات -->
+        <div class="input-group">
+            <label>3- قاموس التخمين (Password List):</label>
+            <textarea rows="5" placeholder="أدخل كروت الشبكة هنا..."></textarea>
+        </div>
+
+        <div class="button-zone">
+            <button onclick="startBruteForce()">بدء عملية الهجوم 🔥</button>
+            <button onclick="scanVulnerabilities()">فحص الثغرات 💀</button>
+        </div>
+
+        <!-- خانة الباسبوردات الصحيحة -->
+        <div class="input-group" style="margin-top: 30px;">
+            <label>النتائج المستخرجة (Cracked Cards):</label>
+            <div id="results" class="success-box">في انتظار الأوامر...</div>
+        </div>
+
+        <!-- قسم الثغرات -->
+        <div class="vulnerability-list">
+            <h3>أشهر ثغرات Mikrotik المعروفة:</h3>
+            <ul>
+                <li><strong>CVE-2018-14847:</strong> ثغرة WinBox الشهيرة لاستخراج ملفات المستخدمين.</li>
+                <li><strong>DNS Cache Poisoning:</strong> تسميم ذاكرة التخزين المؤقت لتحويل المسار.</li>
+                <li><strong>Chimay-Red:</strong> ثغرة استغلال الذاكرة (Stack Overflow) في خادم الويب.</li>
+                <li><strong>Default Credentials:</strong> الدخول عبر الحسابات الافتراضية (admin/blank).</li>
+            </ul>
+        </div>
+    </div>
+
+    <script>
+        function startBruteForce() {
+            document.getElementById('results').innerHTML = "جاري الاتصال بالبوابة... محاولة التخمين بدأت 💀";
+        }
+        function scanVulnerabilities() {
+            alert("بدء فحص المنافذ 80, 8291, 8728...");
+        }
+    </script>
+</body>
+</html>
+
